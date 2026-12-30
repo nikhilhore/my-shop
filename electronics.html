@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electronics | My Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Paste your Meta Pixel base code here -->
+</head>
+
+<body data-page="category" data-cat="electronics">
+  <header>
+    <a class="logo" href="index.html">My Shop</a>
+    <nav>
+      <a href="electronics.html">Electronics</a><a href="clothing.html">Clothing</a><a href="home-kitchen.html">Home
+        &amp; Kitchen</a>
+      <a href="wishlist.html">Wishlist</a><a href="cart.html">Cart (<span id="count">0</span>)</a>
+      <a href="signup.html">Sign up</a><a href="contact.html">Contact</a>
+    </nav>
+    <form class="row" action="search.html">
+      <input name="q" placeholder="Search products" aria-label="Search products" required><button>Search</button>
+    </form>
+  </header>
+  <main>
+    <h1>Electronics</h1>
+    <div id="content"></div>
+  </main>
+  <footer><small>Demo shop for practice. No real orders or payments.</small></footer>
+  <div id="toast" role="status"></div>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

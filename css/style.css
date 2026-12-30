@@ -1,0 +1,135 @@
+:root {
+    color-scheme: light;
+    --bg: #f3f6f4;
+    --card: #fff;
+    --ink: #14281f;
+    --mute: #5b6e65;
+    --line: #d5dfda;
+    --brand: #0f6b4f;
+    --on: #fff;
+    --tag: #ffd84d
+}
+
+@media (prefers-color-scheme:dark) {
+    :root {
+        color-scheme: dark;
+        --bg: #0f1b16;
+        --card: #172720;
+        --ink: #e8f1ec;
+        --mute: #9db1a7;
+        --line: #2b4036;
+        --brand: #5fd0a8;
+        --on: #06251a;
+        --tag: #8a6d00
+    }
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.5 system-ui, sans-serif
+}
+
+header,
+main,
+footer {
+    max-width: 960px;
+    margin: auto;
+    padding: 16px
+}
+
+header,
+nav,
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center
+}
+
+header {
+    justify-content: space-between
+}
+
+a {
+    color: var(--brand)
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 14px
+}
+
+.item,
+main form {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px
+}
+
+.pic {
+    font-size: 3.5rem;
+    text-align: center;
+    display: block;
+    text-decoration: none
+}
+
+.price {
+    background: var(--tag);
+    padding: 0 8px;
+    font-weight: 700;
+    display: inline-block
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    padding: 8px 12px;
+    background: var(--card);
+    color: var(--ink)
+}
+
+button {
+    cursor: pointer
+}
+
+.primary {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: var(--on)
+}
+
+main form {
+    display: grid;
+    gap: 10px;
+    max-width: 420px;
+    margin: 12px 0
+}
+
+#toast {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--ink);
+    color: var(--bg);
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: none
+}
